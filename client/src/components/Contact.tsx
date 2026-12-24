@@ -7,9 +7,9 @@ import { FaDiscord } from "react-icons/fa6";
 
 export default function Contact() {
   const socialLinks = [
-    { name: "GitHub", href: "https://github.com/dumplepo", icon: Github },
-    // { name: "Discord", href: "@pillarsky1226", icon: FaDiscord },
-    { name: "Telegram", href: "@pillarsky1226", icon: Send },
+    { name: "GitHub", href: "https://github.com/pillarsky-dev", icon: Github },
+    { name: "Discord", href: "@pillarsky1226", icon: FaDiscord },
+    { name: "Telegram", href: "@pillarsky", icon: Send },
     // { name: "LinkedIn", href: "https://linkedin.com/in/kevin-sato-74611240b/", icon: Linkedin },
   ];
 
@@ -33,7 +33,7 @@ export default function Contact() {
                  <div className="p-3 bg-white/5 rounded-full border border-white/10">
                    <Mail className="w-6 h-6" />
                  </div>
-                 <span className="font-rajdhani text-lg">junhaong27@gmail.com</span>
+                 <span className="font-rajdhani text-lg">kkk0966541@gmail.com</span>
                </div>
                
                <div className="flex items-center gap-4 text-gray-300 hover:text-primary transition-colors">

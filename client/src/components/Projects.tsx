@@ -14,7 +14,7 @@ const initialProjects = [
     tech: ["LangChain", "FastAPI", "Artificial Intelligence", "Machine Learning", "Python"],
     description: "A modular toolchain for large language model workflows, designed to support document ingestion, retrieval-augmented generation (RAG), and structured evaluation of model outputs. It enables flexible chaining of LLM components for building, testing, and optimizing AI pipelines in production or research environments.",
     livedemo: "",
-    githublink: "https://github.com/dumplepo/LLM_Toolchain.git",
+    githublink: "https://github.com/pillarsky-dev/LLM_Toolchain.git",
   },
   {
     id: 2,
@@ -24,7 +24,7 @@ const initialProjects = [
     tech: ["Python", "Flask (REST + SSE)", "Mistral + Phidata (Agentic)", "LangChain (RAG)", "FAISS", "all-MiniLM-L6-v2", "Pandas", "Bootstrap", "Jinja2"],
     description: "A multi-agent AI platform that transforms raw customer feedback into structured insights using advanced NLP techniques. It goes beyond sentiment analysis by extracting entities, relationships, and comparative opinions through agentic LLM workflows, enabling deeper understanding of customer behavior and feedback patterns for analytics and decision-making.",
     livedemo: "https://bits-dissertation-project-sra-2fdf8c78ca1c.herokuapp.com/",
-    githublink: "https://github.com/dumplepo/Enhanced_Feedback_Analysis_System",
+    githublink: "https://github.com/pillarsky-dev/Enhanced_Feedback_Analysis_System",
   },
   {
     id: 3,
@@ -34,7 +34,7 @@ const initialProjects = [
     tech: ["Computer Vision","Python","Qt Framework","YOLO","Object Detection"],
     description: "A high-performance computer vision system designed for real-time object detection and segmentation in video streams. Built with YOLO-based models and a PyQt interface, it supports GPU-accelerated processing, interactive visualization, and automated reporting, enabling efficient analysis of visual data in dynamic environments.",
     livedemo: "",
-    githublink: "https://github.com/dumplepo/Intelligent_Video_Object_Detection.git",
+    githublink: "https://github.com/pillarsky-dev/Intelligent_Video_Object_Detection.git",
   },
   {
     id: 4,
@@ -44,7 +44,7 @@ const initialProjects = [
     tech: ["Computer Vision","YOLO","Object Detection & Tracking","Python"],
     description: "An end-to-end AI system for analyzing tennis matches using computer vision. It detects players and tracks ball movement using YOLO models, applies court keypoint detection for perspective correction, and generates broadcast-ready video outputs with performance metrics such as shot speed, rally statistics, and player movement analytics.",
     livedemo: "",
-    githublink: "https://github.com/dumplepo/AI_Tennis_Match_Analyzer.git",
+    githublink: "https://github.com/pillarsky-dev/AI_Tennis_Match_Analyzer.git",
   },
   {
     id: 5,
@@ -54,7 +54,7 @@ const initialProjects = [
     tech: ["Image Processing","Deep Learning","Computer Vision","Python","OpenCV"],
     description: "A real-time badminton tracking system built using computer vision and deep learning techniques. It processes live or recorded single-camera footage to detect and track gameplay dynamics, generating accurate match analytics and performance insights for players and coaching analysis.",
     livedemo: "",
-    githublink: "https://github.com/dumplepo/Realtime_badminton_AI_in_Action.git",
+    githublink: "https://github.com/pillarsky-dev/Realtime_badminton_AI_in_Action.git",
   },
   {
     id: 6,
@@ -64,7 +64,7 @@ const initialProjects = [
     tech: ["Groq API", "LLaMA3", "Streamlit", "Python", "FastAPI", "PyMuPDF", "OCR", "JSON Schema"],
     description: "An AI-powered recruitment tool that automates resume screening using OCR and LLaMA 3. It extracts and interprets candidate information from resumes, then classifies applicants into categories such as finalist, on-hold, or rejected, helping streamline and accelerate the hiring process.",
     livedemo: "https://resume-screening-ai-ct5hlbyrzyu78bf7gvrguc.streamlit.app",
-    githublink: "https://github.com/dumplepo/Resume_screening_ai.git",
+    githublink: "https://github.com/pillarsky-dev/Resume_screening_ai.git",
   },
   {
     id: 7,
@@ -74,7 +74,7 @@ const initialProjects = [
     tech: ["Computer Vision","OCR Algorithm","Python","Machine Learning","Deep Learning"],
     description: "A text extraction system that leverages OCR technology (PyTesseract) to convert images and PDF documents into machine-readable text. Built with Python and computer vision techniques, it enables automated document digitization and efficient data extraction for downstream processing and analysis.",
     livedemo: "",
-    githublink: "https://github.com/dumplepo/OCR-based_text_extraction_system.git",
+    githublink: "https://github.com/pillarsky-dev/OCR-based_text_extraction_system.git",
   },
   {
     id: 8,
@@ -84,7 +84,7 @@ const initialProjects = [
     tech: ["Tesseract OCR","Machine Learning","Computer Vision","Deep Learning","Python"],
     description: "An OCR-based image-to-text extraction application built with Python. It uses OpenCV and PyTesseract for preprocessing and text recognition, with a Tkinter GUI that allows users to upload images, apply enhancements like grayscale conversion and denoising, and extract text with improved accuracy for easy viewing and reuse.",
     livedemo: "",
-    githublink: "https://github.com/dumplepo/Image_to_text_OCR_project.git",
+    githublink: "https://github.com/pillarsky-dev/Image_to_text_OCR_project.git",
   },
   {
     id: 9,
@@ -94,7 +94,7 @@ const initialProjects = [
     tech: ["AI Chatbot","AI Agent Development","Artificial Intelligence","Machine Learning"],
     description: "An intelligent AI chatbot designed for customer support and sales automation. It leverages machine learning and agent-based architecture to handle complex user queries, deliver personalized responses, and adapt to company-specific knowledge, improving customer engagement and streamlining support workflows.",
     livedemo: "https://upchat.io/",
-    githublink: "https://github.com/dumplepo/ai_customer_support.git",
+    githublink: "https://github.com/pillarsky-dev/ai_customer_support.git",
   },
   {
     id: 10,
@@ -104,7 +104,7 @@ const initialProjects = [
     tech: ["Computer Vision","PyTorch","Python","Geospatial Data","Satellite Image"],
     description: "An AI-powered agricultural analytics system that integrates data from drones, mobile devices, and satellite imagery to enable real-time crop monitoring. Built with computer vision and geospatial processing techniques, it detects crop health issues and provides actionable insights to improve agricultural productivity and decision-making.",
     livedemo: "https://smartaisolutions.net/",
-    githublink: "https://github.com/dumplepo/agricultural_intelligence.git",
+    githublink: "https://github.com/pillarsky-dev/agricultural_intelligence.git",
   },
   {
     id: 12,
@@ -114,7 +114,7 @@ const initialProjects = [
     tech: ["Python", "FLASK", "TRANSFORMERS", "PYTORCH"],
     description: "An interactive web application for sentiment and emotion analysis using pretrained transformer models. It processes text through a full NLP pipeline including cleaning, tokenization, lemmatization, POS tagging, and NER, then performs inference with multiple models, visualizes results with word clouds, and stores outputs in SQLite with downloadable reports.",
     livedemo: "https://huggingface.co/spaces/aradhyapavan/nlp-sentiment-analysis-pretarined-models",
-    githublink: "https://github.com/dumplepo/NLP_Sentiment_Analysis.git",
+    githublink: "https://github.com/pillarsky-dev/NLP_Sentiment_Analysis.git",
   },
   {
     id: 13,
@@ -124,7 +124,7 @@ const initialProjects = [
     tech: ["LLM Prompt Engineering","Generative AI Software"],
     description: "A Perplexity-style AI assistant that enables users to upload custom documents and query them for accurate, context-aware answers. It uses Retrieval-Augmented Generation (RAG) combined with LLM reasoning to deliver referenced, personalized insights grounded in user-provided data rather than generic responses.",
     livedemo: "https://www.elenaxvora.com/",
-    githublink: "https://github.com/dumplepo/AI-Powered_Document_Intelligence_Platform.git",
+    githublink: "https://github.com/pillarsky-dev/AI-Powered_Document_Intelligence_Platform.git",
   },
   {
     id: 14,
@@ -134,7 +134,7 @@ const initialProjects = [
     tech: ["Retrieval Augmented Generation","Chatbot Development","Generative AI","Prompt Engineering","Vector Database"],
     description: "A domain-specific AI copilot built using Retrieval-Augmented Generation (RAG) to deliver citation-backed answers from a large clinical knowledge base. It processes over 1,000 PDFs along with audio and video content, applying vector search, multi-query retrieval, and reranking to ensure accurate, context-aware responses with full source traceability for healthcare-related insights and summaries.",
     livedemo: "https://ondemandpsych.com/",
-    githublink: "https://github.com/dumplepo",
+    githublink: "https://github.com/pillarsky-dev",
   },
   {
     id: 15,
@@ -144,7 +144,7 @@ const initialProjects = [
     tech: ["Chatbot Development", "AI Model Integration", "ChatGPT", "Generative AI", "GPT-4", "API Integration"],
     description: "A custom knowledge-based chatbot built using GPT APIs and LangChain that allows users to query personalized curriculum content. It uses FAISS vector storage for semantic retrieval and similarity search to fetch relevant context before generating responses, enabling accurate, context-aware conversational AI powered by scalable RESTful backend integration.",
     livedemo: "",
-    githublink: "https://github.com/dumplepo",
+    githublink: "https://github.com/pillarsky-dev",
   },
   {
     id: 16,
@@ -154,7 +154,7 @@ const initialProjects = [
     tech: ["AI Agent Development", "AI Bot", "Telegram", "Pinecone", "Gmail"],
     description: "An AI-powered Telegram assistant designed to automate productivity tasks such as research, scheduling, email handling, and content generation. Built with agent-based AI architecture and Pinecone for contextual memory, it integrates with Telegram and Gmail APIs to enable seamless, context-aware task automation through a single conversational interface.",
     livedemo: "",
-    githublink: "https://github.com/dumplepo",
+    githublink: "https://github.com/pillarsky-dev",
   },
   {
     id: 17,
@@ -164,7 +164,7 @@ const initialProjects = [
     tech: ["AI Agent", "AI Chatbot", "RAG", "Medical Transcription"],
     description: "An AI-powered educational chatbot designed for medical trainees, trained on recorded learning sessions to answer repetitive questions with context-aware responses. It uses RAG and medical transcription techniques to retrieve relevant information and reference timestamps from training content, improving knowledge access and learning efficiency.",
     livedemo: "https://www.metabolicfitnesspro.com/",
-    githublink: "https://github.com/dumplepo",
+    githublink: "https://github.com/pillarsky-dev",
   },
   {
     id: 18,
@@ -174,7 +174,7 @@ const initialProjects = [
     tech: ["Flutter", "AI", "Health/Fitness", "Wearables", "Real-time sync"],
     description: "Built an AI-powered iOS and Android health and longevity app that calculates biological age from questionnaires and wearable data, delivers personalized health insights and recommendations, and features a pixel-perfect MVVM interface, REST API integrations, and optimized performance.",
     livedemo: "https://www.rejuve.ai/",
-    githublink: "",
+    githublink: "https://github.com/pillarsky-dev",
   },
     {
     id: 19,
@@ -184,7 +184,7 @@ const initialProjects = [
     tech: ["Flutter", "iOS", "Android", "Analytics", "Push Notifications"],
     description: "Built a mobile app that enables influencers and everyday users to earn money by sharing trusted brand and product referrals through SMS, with real-time referral tracking and campaign analytics to measure engagement and improve performance.",
     livedemo: "https://dstro.co/",
-    githublink: "https://github.com/dumplepo",
+    githublink: "https://github.com/pillarsky-dev",
   },
   // {
   //   id: 2,
@@ -194,7 +194,7 @@ const initialProjects = [
   //   tech: [""],
   //   description: "",
   //   livedemo: "",
-  //   githublink: "https://github.com/dumplepo",
+  //   githublink: "https://github.com/pillarsky-dev",
   // },
 
 ];

@@ -14,7 +14,7 @@ const initialProjects = [
     tech: ["Groq API", "LLaMA3", "Streamlit", "Python", "FastAPI", "PyMuPDF", "OCR", "JSON Schema"],
     description: "This AI resume screening tool enables companies to conduct recruitment faster and smarter by utilizing OCR technology to scan resumes and LLaMA 3 to interpret their content, thereby rapidly evaluating and categorizing applicants (as finalists, on hold, or rejected).",
     livedemo: "https://resume-screening-ai-ct5hlbyrzyu78bf7gvrguc.streamlit.app",
-    githublink: "https://github.com/dumplepo/Resume_screening_ai.git",
+    githublink: "https://github.com/pillarsky-dev/Resume_screening_ai.git",
   },
   {
     id: 2,
@@ -24,7 +24,7 @@ const initialProjects = [
     tech: ["Python", "FLASK", "TRANSFORMERS", "PYTORCH"],
     description: "An interactive Flask web app for sentiment and emotion analysis using pretrained Transformer models. It applies a full NLP pipeline (cleaning, tokenization, lemmatization, POS, NER), runs inference with multiple models, generates a word cloud, persists results in SQLite, and provides a downloadable analysis report.",
     livedemo: "https://huggingface.co/spaces/aradhyapavan/nlp-sentiment-analysis-pretarined-models",
-    githublink: "https://github.com/dumplepo/NLP_Sentiment_Analysis.git",
+    githublink: "https://github.com/pillarsky-dev/NLP_Sentiment_Analysis.git",
   },
   {
     id: 3,
@@ -34,7 +34,7 @@ const initialProjects = [
     tech: ["Python", "Flask (REST + SSE)", "Mistral + Phidata (Agentic)", "LangChain (RAG)", "FAISS", "all-MiniLM-L6-v2", "Pandas", "Bootstrap", "Jinja2"],
     description: "A multi-agent NLP platform that extracts rich, structured insights from customer feedback. Beyond basic sentiment analysis, it performs NER, Sentiment Quintuple Extraction, Coreference Resolution, and Comparative Opinion Mining — powered by agentic LLM workflows.",
     livedemo: "https://bits-dissertation-project-sra-2fdf8c78ca1c.herokuapp.com/",
-    githublink: "https://github.com/dumplepo/Enhanced_Feedback_Analysis_System",
+    githublink: "https://github.com/pillarsky-dev/Enhanced_Feedback_Analysis_System",
   },
   {
     id: 4,
@@ -44,7 +44,7 @@ const initialProjects = [
     tech: ["LangChain", "FastAPI", "Artificial Intelligence", "Machine Learning", "Python"],
     description: "Toolchain for LLMs built on LangChain, providing a flexible framework for document processing, retrieval-augmented generation (RAG), and model evaluation.",
     livedemo: "",
-    githublink: "https://github.com/dumplepo/LLM_Toolchain.git",
+    githublink: "https://github.com/pillarsky-dev/LLM_Toolchain.git",
   },
 ];
 
