@@ -40,7 +40,7 @@ export default function Contact() {
                  <div className="p-3 bg-white/5 rounded-full border border-white/10">
                    <MapPin className="w-6 h-6" />
                  </div>
-                 <span className="font-rajdhani text-lg">Osaka, JP</span>
+                 <span className="font-rajdhani text-lg">Osaka, Japan</span>
                </div>
              </div>
 
